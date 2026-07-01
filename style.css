@@ -1,0 +1,16 @@
+crazygl-hero[data-crazygl="animated-404"] crazygl-stage { position: relative; overflow: hidden; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-bg { position: absolute; inset: 0; pointer-events: none; }
+crazygl-hero[data-crazygl="animated-404"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-wrap { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-code { display: inline-flex; align-items: center; line-height: 0.9; gap: 0; letter-spacing: -0.04em; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-zero { position: relative; display: inline-block; border-radius: 9999px; overflow: hidden; box-shadow: inset 0 0 0 0.06em currentColor; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-sclera { position: absolute; inset: 8%; border-radius: 9999px; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-iris-wrap { position: absolute; inset: 0; display: grid; place-items: center; transition: transform 90ms ease-out; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-iris { width: 52%; height: 52%; border-radius: 9999px; box-shadow: inset 0 0 12px rgba(0,0,0,0.4); }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-pupil-wrap { position: absolute; inset: 0; display: grid; place-items: center; transition: transform 90ms ease-out; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-pupil { width: 22%; height: 22%; border-radius: 9999px; position: relative; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-shine { position: absolute; width: 14%; height: 14%; border-radius: 9999px; background: rgba(255,255,255,0.85); top: 30%; left: 36%; filter: blur(0.6px); }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-h { font-size: clamp(20px, 3.4vw, 44px); margin: 0; line-height: 1.1; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-sub { display: block; margin: 0; max-width: 560px; text-align: center; font-size: clamp(13px, 1.4vw, 16px); line-height: 1.5; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-cta { display: inline-block; padding: 12px 22px; border-radius: 9999px; color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 12px 30px rgba(91,141,239,0.35); transition: transform 120ms ease; }
+crazygl-hero[data-crazygl="animated-404"] .crazygl-404-cta:hover { transform: translateY(-2px); }

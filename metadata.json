@@ -1,0 +1,168 @@
+{
+  "name": "Animated 404",
+  "slug": "animated-404",
+  "version": 1,
+  "description": "Oversized 404 hero with the middle 0 swapped for an idle-orbiting glowing eye \u2014 the kind of error page people actually screenshot.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "404",
+    "error",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1780617600000,
+  "poster": "/images/heroes/animated-404.png",
+  "install": {
+    "package": "@crazygl/hero-animated-404"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "errorCode",
+            "label": "Error code",
+            "type": "text",
+            "default": "404"
+          },
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "Page not found"
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": "The thing you were looking for has been moved, deleted, or it never existed."
+          },
+          {
+            "id": "ctaLabel",
+            "label": "Button label",
+            "type": "text",
+            "default": "Take me home"
+          },
+          {
+            "id": "ctaHref",
+            "label": "Button link",
+            "type": "text",
+            "default": "/"
+          }
+        ]
+      },
+      {
+        "label": "Eye",
+        "fields": [
+          {
+            "id": "irisColor",
+            "label": "Iris colour",
+            "type": "color",
+            "default": "#5b8def"
+          },
+          {
+            "id": "pupilColor",
+            "label": "Pupil colour",
+            "type": "color",
+            "default": "#0a0c14"
+          },
+          {
+            "id": "scleraColor",
+            "label": "Sclera colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "eyeSensitivity",
+            "label": "Eye tracking",
+            "type": "slider",
+            "default": 0.35,
+            "min": 0,
+            "max": 1,
+            "step": 0.05
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "codeColor",
+            "label": "404 colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#dadce0"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 800,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          },
+          {
+            "id": "accentColor",
+            "label": "Accent glow",
+            "type": "color",
+            "default": "#5b8def"
+          }
+        ]
+      }
+    ]
+  }
+}
