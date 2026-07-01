@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-animated-404",
-	"version": "0.1.0",
-	"description": "Animated 404 — a glitchy animated 404 page hero with shifting digits",
+	"version": "0.1.1",
+	"description": "Animated 404 — Oversized 404 hero with the middle 0 swapped for an idle-orbiting glowing eye — the kind of error page people actually screenshot. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,27 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"404",
+		"error",
+		"typography",
+		"animated-404",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-animated-404/issues"
 	}
 }
